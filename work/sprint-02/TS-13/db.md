@@ -23,6 +23,8 @@
 
 - `SELECT` выполнен успешно.
 - `INSERT` завершен отказом `permission denied`.
+- `UPDATE` завершен отказом `permission denied`.
+- `DELETE` завершен отказом `permission denied`.
 
 
 
